@@ -5,6 +5,27 @@
     <description>Projects, drives and agents.</description>
     <language>en</language>
     <item>
+      <title>1.45.0</title>
+      <pubDate>Sat, 05 Dec 2026 11:16:27 -0800</pubDate>
+      <sparkle:version>1143</sparkle:version>
+      <sparkle:shortVersionString>1.45.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Library: one shared list of cameras, lenses and crew from the server, in its own window (View › Library, ⇧⌘L). Lenses show Mount, Squeeze and Image Circle; a Used Before filter; crew email and phone copy on a click.&lt;/li&gt;
+&lt;li&gt;Setup Profiles: Save edits in place; a new version only when asked. Sub-sections, reorder and a User Setup Files slot.&lt;/li&gt;
+&lt;li&gt;Settings › Libraries › Backups: Crew Directory and Library sheets back up to Drive automatically.&lt;/li&gt;
+&lt;li&gt;Shoots: Clear Dates in one click keeps the shoot, dateless, and warns first when Studio days hold scheduled scenes.&lt;/li&gt;
+&lt;li&gt;Files tab: Move to Shoot; Google Docs, Sheets and Slides open in Google's editor.&lt;/li&gt;
+&lt;li&gt;Sign-in matches Studio's; the old shared password is gone.&lt;/li&gt;
+&lt;li&gt;Agents: Edit with Claude on a hand-built agent's page.&lt;/li&gt;
+&lt;li&gt;Calendar event from a call sheet: leave alert from where you are.&lt;/li&gt;
+&lt;li&gt;Showcase: Make HQ and LQ Stills switch; showcase stills replace dailies selects.&lt;/li&gt;
+&lt;li&gt;Fewer server checks in the background (lower Cloudflare use); clicks no longer flash.&lt;/li&gt;
+&lt;li&gt;Date pickers start their weeks on Sunday.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycreative/projects-console-releases/releases/download/v1.45.0/Project-Console-1.45.0.zip" length="42471500" type="application/octet-stream" sparkle:edSignature="KDHVQe8j4ZJjnDWJFakSaYBxFcnyjQx/2E4tJD+BLbEzyaUAmhxG6bWS4y6F5qvcL92irg3xXOa3TpCQeBZ2AQ==" />
+    </item>
+    <item>
       <title>1.44.0</title>
       <pubDate>Wed, 18 Nov 2026 11:45:40 -0800</pubDate>
       <sparkle:version>742</sparkle:version>
