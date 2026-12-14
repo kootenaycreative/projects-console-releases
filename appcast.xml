@@ -5,6 +5,17 @@
     <description>Projects, drives and agents.</description>
     <language>en</language>
     <item>
+      <title>1.47.0</title>
+      <pubDate>Mon, 14 Dec 2026 05:42:41 -0800</pubDate>
+      <sparkle:version>2109</sparkle:version>
+      <sparkle:shortVersionString>1.47.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Stills and Library files load from the server; no more waiting on Google Drive.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycreative/projects-console-releases/releases/download/v1.47.0/Project-Console-1.47.0.zip" length="23316403" type="application/octet-stream" sparkle:edSignature="w1Bi7CA80yUgjdKT/sdpCP+EzRcptQYhevdu5IGSFKdzbggsX4vYJnKdSSGKAqoZfoi9yNgva2s+OcqtkFjZBA==" />
+    </item>
+    <item>
       <title>1.46.0</title>
       <pubDate>Sun, 13 Dec 2026 22:34:33 -0800</pubDate>
       <sparkle:version>2100</sparkle:version>
