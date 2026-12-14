@@ -5,6 +5,25 @@
     <description>Projects, drives and agents.</description>
     <language>en</language>
     <item>
+      <title>1.46.0</title>
+      <pubDate>Sun, 13 Dec 2026 22:34:33 -0800</pubDate>
+      <sparkle:version>2100</sparkle:version>
+      <sparkle:shortVersionString>1.46.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Account corner at the bottom of the sidebar, with Settings › Account: your name, sign-in methods and signed-in devices (the list folds after a few, Show More opens the rest).&lt;/li&gt;
+&lt;li&gt;Project Settings › Modes: Script Type, Screenplay or Flexible.&lt;/li&gt;
+&lt;li&gt;Shoots: Location is a city picker; call times and leave times use that city's clock.&lt;/li&gt;
+&lt;li&gt;Add Shoot: one sheet with the camera from the spec sheet and the scenes ticked.&lt;/li&gt;
+&lt;li&gt;Remove Shoot asks at once and lists what it would affect; Moved Files… can put files back.&lt;/li&gt;
+&lt;li&gt;Settings › New Projects › Backup Sheets: a folder and format per sheet.&lt;/li&gt;
+&lt;li&gt;Needs You: long requests read in full and answered in the app.&lt;/li&gt;
+&lt;li&gt;Update Required and Update Available show in the footer when the server needs a newer app.&lt;/li&gt;
+&lt;li&gt;Files and Portal open a project without a loading flash.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycreative/projects-console-releases/releases/download/v1.46.0/Project-Console-1.46.0.zip" length="23331641" type="application/octet-stream" sparkle:edSignature="xGOP8ES9SrrPVsHvkPrKW1flT7ZXHcqzrmNpw61g+xyJhVykrBd7/SHha3HDXLy6YNlQJQNkFg0IMO2wXSnuCQ==" />
+    </item>
+    <item>
       <title>1.45.0</title>
       <pubDate>Sat, 05 Dec 2026 11:16:27 -0800</pubDate>
       <sparkle:version>1143</sparkle:version>
