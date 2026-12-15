@@ -5,6 +5,17 @@
     <description>Projects, drives and agents.</description>
     <language>en</language>
     <item>
+      <title>1.47.1</title>
+      <pubDate>Tue, 15 Dec 2026 14:56:53 -0800</pubDate>
+      <sparkle:version>2220</sparkle:version>
+      <sparkle:shortVersionString>1.47.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>&lt;ul&gt;&lt;ul&gt;
+&lt;li&gt;Camera spec sheet notes save when you press Done, and go to the shoot you typed them in.&lt;/li&gt;
+&lt;/ul&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://github.com/kootenaycreative/projects-console-releases/releases/download/v1.47.1/Project-Console-1.47.1.zip" length="23730856" type="application/octet-stream" sparkle:edSignature="fqAuBooBGVo3ni94/n1q3qxRIfa+xsuUvEOQ9Owp24p/PNkzflH1i5+C7u6FOX5JMgBnnX30l4Odr9RefIiyDA==" />
+    </item>
+    <item>
       <title>1.47.0</title>
       <pubDate>Mon, 14 Dec 2026 05:42:41 -0800</pubDate>
       <sparkle:version>2109</sparkle:version>
